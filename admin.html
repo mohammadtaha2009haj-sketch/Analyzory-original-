@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>پنل مدیریت | TAHA</title>
+  <meta name="theme-color" content="#0A0F1C">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-body">
+  <main id="loginView" class="login-view" aria-live="polite"></main>
+
+  <div id="appView" class="app-view" hidden>
+    <header class="ad-header">
+      <div class="ad-brand">
+        <img src="assets/img/logo-admin-header.png" alt="" width="40" height="40">
+        <div><strong>TAHA</strong><small>پنل مدیریت</small></div>
+      </div>
+      <div class="ad-header-actions">
+        <a class="ad-link" href="index.html" target="_blank" rel="noopener">مشاهده سایت</a>
+        <button class="ad-btn ad-btn-ghost" id="logoutBtn" type="button">خروج</button>
+      </div>
+    </header>
+    <nav class="ad-tabs" id="adTabs" aria-label="بخش‌های پنل"></nav>
+    <section class="ad-main" id="adView" tabindex="-1"></section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/vendor/supabase.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

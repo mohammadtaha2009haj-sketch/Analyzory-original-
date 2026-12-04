@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TAHA">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#1C2230"/>
+      <stop offset="1" stop-color="#06080F"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#bg)" stroke="#D9CDB4" stroke-width="1.5"/>
+  <g fill="none" stroke="#F1EBDD" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 15v34M45 15v34M19 31h26"/>
+    <path d="M26 15h12M32 15v16"/>
+    <path d="M24 49l8-18 8 18M27.5 42h9"/>
+  </g>
+</svg>
